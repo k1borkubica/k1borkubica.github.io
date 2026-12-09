@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>k1borkubica — мой сайт</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: #090910;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Размытое разноцветное свечение по диагонали */
+    .fire {
+      position: fixed;
+      z-index: 0;
+      width: 120vw;
+      height: 45vh;
+      left: -10vw;
+      top: 28%;
+      transform: rotate(-17deg);
+      filter: blur(75px);
+      opacity: .8;
+      background:
+        radial-gradient(ellipse at 18% 50%, #ff3d5a 0 8%, transparent 35%),
+        radial-gradient(ellipse at 42% 50%, #ff9a32 0 9%, transparent 37%),
+        radial-gradient(ellipse at 64% 50%, #a34dff 0 10%, transparent 38%),
+        radial-gradient(ellipse at 82% 50%, #28d9ff 0 8%, transparent 34%);
+      animation: glow 7s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { transform: translate(-2%, 2%) rotate(-17deg) scale(.95); }
+      to   { transform: translate(2%, -2%) rotate(-13deg) scale(1.08); }
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      width: min(90%, 680px);
+      padding: 52px 28px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 28px;
+      background: rgba(15, 15, 26, .64);
+      box-shadow: 0 20px 80px rgba(0,0,0,.4);
+      backdrop-filter: blur(14px);
+      animation: appear 1s ease-out both;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hello {
+      color: #d3c8ff;
+      font-size: 15px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 14px 0;
+      font-size: clamp(38px, 9vw, 76px);
+      letter-spacing: -3px;
+      background: linear-gradient(90deg, #fff, #ffae67, #d5a5ff, #78eaff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    p {
+      margin: 0 auto 30px;
+      max-width: 430px;
+      color: #d5d3df;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .links a {
+      padding: 13px 20px;
+      color: white;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      transition: transform .2s, background .2s;
+    }
+
+    .links a:hover {
+      transform: translateY(-3px);
+      background: rgba(255,255,255,.18);
+    }
+
+    footer {
+      margin-top: 32px;
+      color: #aaa7b8;
+      font-size: 13px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="fire" aria-hidden="true"></div>
+
+  <main>
+    <div class="hello">Всем привет! Я создал сайт</div>
+    <h1>k1borkubica</h1>
+    <p>
+      Я начинающий блогер. Заходи на мои страницы —
+      впереди будет много интересного!
+    </p>
+
+    <nav class="links" aria-label="Мои соцсети">
+      <a href="https://youtube.com/@k1borkubica" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://tiktok.com/@k1borkubica" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://t.me/k1borkubica" target="_blank" rel="noopener">Telegram</a>
+    </nav>
+
+    <footer>Спасибо, что заглянул ✨</footer>
+  </main>
+</body>
+</html>
