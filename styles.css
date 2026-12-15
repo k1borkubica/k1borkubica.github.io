@@ -169,6 +169,31 @@ h1 span {
   line-height: 1.75;
 }
 
+.holiday-greeting {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 18px;
+  padding: 14px 22px;
+  border: 1px solid rgba(255, 202, 105, 0.3);
+  border-radius: 14px;
+  background: linear-gradient(110deg, rgba(141, 45, 37, 0.22), rgba(27, 91, 61, 0.2));
+  box-shadow: 0 0 36px rgba(245, 169, 79, 0.08);
+}
+
+.holiday-title {
+  margin: 0 0 5px;
+  color: #ffd48a;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.holiday-greeting p:last-child {
+  margin: 0;
+  color: #d3cec5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
