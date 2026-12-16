@@ -35,7 +35,7 @@ body {
     radial-gradient(ellipse at 82% 17%, rgba(255, 72, 83, 0.26), transparent 25%),
     radial-gradient(ellipse at 76% 74%, rgba(38, 158, 111, 0.24), transparent 32%),
     radial-gradient(ellipse at 25% 80%, rgba(239, 177, 82, 0.2), transparent 25%),
-    url("hero-photo.png") center 35% / cover no-repeat,
+    url("avatar.webp") center 35% / cover no-repeat,
     linear-gradient(145deg, #102031, #171322 55%, #0c201c);
   filter: blur(3px);
   transform: scale(1.04);
